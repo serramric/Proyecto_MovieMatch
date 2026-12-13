@@ -1,0 +1,31 @@
+# Entornos y cachés de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS y editores
+.DS_Store
+.vscode/
+.idea/
+
+# Configuración local y secretos
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Almacenamiento local y datos descargados o generados
+qdrant_storage/
+qdrant_data/
+nebula_data/
+/_01_datos/01_fuentes/
+/_01_datos/02_procesados/
+_01_datos/catalogo_*.json
+_01_datos/reporte_*.json
+*.zip
+
+# Copias antiguas locales
+app_anterior.py
+MovieMatch_actualizacion_Streamlit/
